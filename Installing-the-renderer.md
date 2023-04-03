@@ -1,4 +1,4 @@
-There are two similar ways of adding the AI-NC package/s to your repository. The first is adding a line to your `.npmrc` file, and the second is adding them with `npm` or `yarn`.
+There are two similar ways of adding the AI-NC package/s to your repository. The first is adding a line to your `.npmrc` file, and the second is adding them with `npm` or `yarn`. The following instructions are for `npm` but `yarn` has analogous methods.
 
 ## Using `.npmrc`
 
