@@ -38,7 +38,7 @@ window.renderer_event_listener = (event: String, data?: any) => {
 };
 ```
 
-The details of these events and the accompanying data are in the events section. TODO: LINK
+The details of these events and the accompanying data are in the [events section](https://github.com/AI-NC/web-renderer/wiki/Renderer-Commands).
 
 ## Opening and Closing the Renderer
 
