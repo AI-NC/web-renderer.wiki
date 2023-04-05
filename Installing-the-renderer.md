@@ -1,5 +1,9 @@
 There are two similar ways of adding the AI-NC package/s to your repository. The first is adding a line to your `.npmrc` file, and the second is adding them with `npm` or `yarn`. The following instructions are for `npm` but `yarn` has analogous methods.
 
+## Getting an authorisation token
+
+As the NPM packages are public I believe anyone can generate an access token to download them. You need to [create a GitHub access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) with the `read:packages` permission.
+
 ## Using `.npmrc`
 
 `.npmrc` is a good set-and-forget method for using these packages in local development
@@ -9,6 +13,7 @@ There are two similar ways of adding the AI-NC package/s to your repository. The
 2. To your `.npmrc` add:
 ```
 @ai-nc:registry=https://npm.pkg.github.com/ai-nc
+//npm.pkg.github.com/ai-nc:_authToken=YOUR-ACCESS-TOKEN
 ```
 
 3. Then packages can be added to you `package.json` as a dependency: 
@@ -34,6 +39,7 @@ Directly setting the registry with a package manager is less ergonomic for local
 1. To allow the use of these packages in a build environment add the following command to your preBuild phase (these must be executed before `npm install`).
 ```
 npm config set @ai-nc:registry=https://npm.pkg.github.com/ai-nc
+npm config set //npm.pkg.github.com/ai-nc:_authToken=YOUR-ACCESS-TOKEN
 ```
 
 2. Build your project normally with `@ai-nc` dependencies as above.
@@ -47,6 +53,7 @@ frontend:
     preBuild:
       commands:
         - npm config set @ai-nc:registry=https://npm.pkg.github.com/ai-nc
+        - npm config set //npm.pkg.github.com/ai-nc:_authToken=YOUR-ACCESS-TOKEN
         - npm install
     build:
       commands:
