@@ -1,4 +1,4 @@
-[**##Home**](https://github.com/AI-NC/web-renderer/wiki)
+## [**Home**](https://github.com/AI-NC/web-renderer/wiki)
 
 [**Installation**](https://github.com/AI-NC/web-renderer/wiki/Installing-the-renderer)
 
