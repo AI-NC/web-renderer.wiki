@@ -2,7 +2,7 @@ There are two similar ways of adding the AI-NC package/s to your repository. The
 
 ## Getting an authorisation token
 
-As the NPM packages are public I believe anyone can generate an access token to download them. You need to [create a GitHub access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) with the `read:packages` permission.
+As the NPM packages are public I believe anyone can generate an access token to download them. You need to [create a GitHub access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) with the `read:packages` permission. If you are still having trouble downloading the package contact support.
 
 ## Using `.npmrc`
 
