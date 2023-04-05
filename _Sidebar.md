@@ -1,9 +1,9 @@
-##[**Home**](https://github.com/AI-NC/web-renderer/wiki)
+[##**Home**](https://github.com/AI-NC/web-renderer/wiki)
 
-##[**Installation**](https://github.com/AI-NC/web-renderer/wiki/Installing-the-renderer)
+[**Installation**](https://github.com/AI-NC/web-renderer/wiki/Installing-the-renderer)
 
-##[**Creating .golf files**](https://github.com/AI-NC/web-renderer/wiki/Getting-.golf-Files)
+[**Creating .golf files**](https://github.com/AI-NC/web-renderer/wiki/Getting-.golf-Files)
 
-##[**Using the Renderer**](https://github.com/AI-NC/web-renderer/wiki/Using-Renderer-Core)
+[**Using the Renderer**](https://github.com/AI-NC/web-renderer/wiki/Using-Renderer-Core)
 
-##[**Renderer Commands**](https://github.com/AI-NC/web-renderer/wiki/Renderer-Commands)
+[**Renderer Commands**](https://github.com/AI-NC/web-renderer/wiki/Renderer-Commands)
