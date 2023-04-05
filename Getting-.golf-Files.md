@@ -4,7 +4,7 @@ The AI-NC API provides a way to generate '.golf' files from '.step' files that c
 
 ## Saving '.golf' files
 
-During beta the the '.golf' file format is likely to change, as such saving the files is not recommended. A new request should be sent each time a user wishes to view a file. Once the renderer is out of beta this recommendation may change.
+During beta the the '.golf' file format is likely to change, as such saving the files is **not recommended**. A new request should be sent each time a user wishes to view a file. Once the renderer is out of beta this recommendation may change.
 
 ## Endpoint
 
