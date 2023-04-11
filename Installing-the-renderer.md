@@ -20,8 +20,8 @@ As the NPM packages are public I believe anyone can generate an access token to 
 
 ```
 "dependencies": {
-    "@ai-nc/renderer-core": "^0.1.0",
-    "@ai-nc/renderer-react": "^0.1.0",
+    "@ai-nc/renderer-core": "^0.2.0",
+    "@ai-nc/renderer-react": "^0.2.0",
     ...
 },
 ```
