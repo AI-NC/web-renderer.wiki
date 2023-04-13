@@ -57,11 +57,11 @@ This event is emitted every time a user selects a face or edge, or clicks off th
 
 Logging events are for the renderer to provide operational feedback to your JS/TS application. The data is a string containing the information.
 
-`(event: "Info", data: String })` - The renderer has information to log, primarily helpful in development.
+`(event: "Info", data: String )` - The renderer has information to log, primarily helpful in development.
 
-`(event: "Warning", data: String })` - The renderer has run into a recoverable problem and will continue.
+`(event: "Warning", data: String )` - The renderer has run into a recoverable problem and will continue.
 
-`(event: "Error", data: String })` - The renderer has run into an un-recoverable problem.
+`(event: "Error", data: String )` - The renderer has run into an un-recoverable problem.
 
 # Events when using the react component
 
