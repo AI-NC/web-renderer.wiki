@@ -30,30 +30,49 @@ onContextMenu={(e) => e.preventDefault()}
 @contextmenu="$event.preventDefault()"
 ```
 
-Before starting the renderer, a function must be mounted to the window to allow the renderer to send messages and data to the surrounding application. This function must be mounted directly to the window and called `renderer_event_listener`:
-
-```typescript
-window.renderer_event_listener = (event: String, data?: any) => {
-  /// Do something with the event!
-};
-```
-
-The details of these events and the accompanying data are in the [events section](https://github.com/AI-NC/web-renderer/wiki/Renderer-Commands).
-
 ## Opening and Closing the Renderer
 
 Once the canvas is loaded, and the event listener is mounted to the window, the renderer can now be loaded. This is done by creating a new `RendererCore.GolfRenderer` Object. This object should then be saved as it is used to send commands from the surrounding application to the renderer.
 
 ```typescript
-let renderer = new RendererCore.GolfRenderer(golf, print_debug_info);
+let print_debug_info = true;
+let update_function = (event: String, data?: any) => this.handleEvent(event, data);
+
+let renderer = new RendererCore.GolfRenderer(update_function, print_debug_info);
 ```
 
 Up to two arguments can be supplied to the renderer. `print_debug_info` logs a variety of useful info to the console, and it is highly recommended to enable this option during development, then disable it for production builds.
 
-`golf` is a Uint8Array containing the raw bytes of a model to be rendered as soon as the renderer is loaded. For details on the structure of this array, see the load command below.
+`update_function` is a function used by the renderer to update send events to your application. For details on how to create the update_function see the [events section](https://github.com/AI-NC/web-renderer/wiki/Renderer-Events);
 
 **BEFORE** the canvas is removed from the DOM tree, the renderer must be closed, or it will not be able to reopen without refreshing the page. This can be done with the close command.
 
 ```typescript
 renderer.close();
 ```
+
+# Using the React component
+
+The react component handles creation of the canvas and the loading of the wasm for you. It can be be used like any normal component:
+
+```typescript
+export default class App extends Component {
+  // ...Component logic...
+
+  render(): ReactNode {
+    let update_function = (event: String, data?: any) => this.update(event, data);
+
+    return (
+      <div style={{ width: "100%", height: "100%" }}>
+        <AINCRenderer update_function={update_function} ref={this.state.renderer} ></AINCRenderer>
+      </div>
+    );
+  }
+}
+```
+
+Note that we have created a ref to the object, as the renderer has methods we can use to [send commands to the renderer](https://github.com/AI-NC/web-renderer/wiki/Renderer-Commands#commands-when-using-the-react-component).
+
+Likewise we have provided an [update_function](https://github.com/AI-NC/web-renderer/wiki/Renderer-Events#events-when-using-the-react-component) so the renderer can send messages to your application.
+
+_A full example can be seen in [renderer-react/App.tsx](https://github.com/AI-NC/web-renderer/blob/main/renderer-react/src/App.tsx)_
