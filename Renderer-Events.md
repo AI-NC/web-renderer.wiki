@@ -62,3 +62,26 @@ Logging events are for the renderer to provide operational feedback to your JS/T
 `(event: "Warning", data: String })` - The renderer has run into a recoverable problem and will continue.
 
 `(event: "Error", data: String })` - The renderer has run into an un-recoverable problem.
+
+# Events when using the react component
+
+Events work exactly the same way with the react component, except the listener function is passed in as a property of the component:
+
+```typescript
+export default class App extends Component {
+  // ...Component logic...
+
+  render(): ReactNode {
+    // We still need to make wrap our update function in a closure
+    let update_function = (event: String, data?: any) => this.update(event, data);
+
+    return (
+      <div style={{ width: "100%", height: "100%" }}>
+        <AINCRenderer update_function={update_function} ref={this.state.renderer} ></AINCRenderer>
+      </div>
+    );
+  }
+}
+```
+
+_A full example can be seen in [renderer-react/App.tsx](https://github.com/AI-NC/web-renderer/blob/main/renderer-react/src/App.tsx)_
