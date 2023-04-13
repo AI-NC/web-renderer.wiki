@@ -9,7 +9,7 @@ renderer.load(golf_file_bytes);
 renderer.close();
 ```
 
-_Although this snippet does not include it it is recommended to wait for the renderer to emit a [**Renderer Loaded**] event before sending any commands_
+_Although this snippet does not include it it is recommended to wait for the renderer to emit a **[Renderer Loaded](https://github.com/AI-NC/web-renderer/wiki/Renderer-Events#renderer-loaded-event-renderer_loaded-data-undefined)** event before sending any commands_
 
 ## The currently supported commands are:
 
