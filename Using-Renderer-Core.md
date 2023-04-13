@@ -43,7 +43,7 @@ let renderer = new RendererCore.GolfRenderer(update_function, print_debug_info);
 
 Up to two arguments can be supplied to the renderer. `print_debug_info` logs a variety of useful info to the console, and it is highly recommended to enable this option during development, then disable it for production builds.
 
-`update_function` is a function used by the renderer to update send events to your application. For details on how to create the update_function see the [events section](https://github.com/AI-NC/web-renderer/wiki/Renderer-Events);
+`update_function` is a function used by the renderer to update send events to your application. For details on how to create the update_function see the [events section](https://github.com/AI-NC/web-renderer/wiki/Renderer-Events).
 
 **BEFORE** the canvas is removed from the DOM tree, the renderer must be closed, or it will not be able to reopen without refreshing the page. This can be done with the close command.
 
