@@ -7,3 +7,5 @@
 ### [**Using the Renderer**](https://github.com/AI-NC/web-renderer/wiki/Using-Renderer-Core)
 
 ### [**Renderer Commands**](https://github.com/AI-NC/web-renderer/wiki/Renderer-Commands)
+
+### [**Renderer Events**](https://github.com/AI-NC/web-renderer/wiki/Renderer-Events)
