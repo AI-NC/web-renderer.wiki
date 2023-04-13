@@ -5,7 +5,6 @@ Commands are used to allow for control of the renderer from the surrounding appl
 let renderer = new RendererCore.GolfRenderer();
 
 renderer.load(golf_file_bytes);
-renderer.identify([12,34,68]);
 
 renderer.close();
 ```
@@ -20,7 +19,7 @@ The file must be passed in as a Uint8Array containing the raw bytes of the model
 
 .golf files can be created by sending step files to the [AI-NC API](https://github.com/AI-NC/web-renderer/wiki/Getting-.golf-Files).
 
-### `focus(ids: Uint32Array): void`
+### `focus(ids: [String]): void`
 
 Focus the provided faces and edges.
 
@@ -30,9 +29,7 @@ Sending a focus event with an empty vector will clear all focus and identify eve
 
 The ID of faces and edges are emitted by 'on_select' events when a user interacts with the model.
 
-**NOTE: This event has been temporarily disabled**
-
-### `identify(ids: Uint32Array): void`
+### `identify(ids: [String]): void`
 
 Highlight the provided faces and edges.
 
@@ -41,8 +38,6 @@ Identify is a weaker highlight than focus. It applies a lower opacity to other f
 Sending an Identify event with an empty vector will clear all identify events.
 
 The ID of faces and edges are emitted by 'on_select' events when a user interacts with the model.
-
-**NOTE: This event has been temporarily disabled**
 
 ### `close(): void`
 
