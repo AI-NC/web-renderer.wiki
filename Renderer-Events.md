@@ -25,7 +25,8 @@ class MyClass {
   }
 
   constructor() {
-    // Here we are creating wrapping this.handleEvent() in a closure, so the update function can access MyClass from within the renderer
+    // Here we are creating wrapping this.handleEvent() in a closure, so the update function
+    // can access MyClass from within the renderer
     let update_function = (event: String, data?: any) => this.handleEvent(event, data);
 
     let renderer = new RendererCore.GolfRenderer(update_function);
