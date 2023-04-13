@@ -45,7 +45,7 @@ The ID of faces and edges are emitted by 'on_select' events when a user interact
 
 The close function **MUST** be called when the canvas element the renderer is drawing to is unloaded. Otherwise the renderer will crash and cannot be relaunched without refreshing the window.
 
-## Commands when using the react component
+# Commands when using the react component
 
 The react component has some quality of life additions. Namely that close() will be automatically called as the component is unmounted. The other commands can be called using their respective functions on the `AINCRenderer` component.
 
