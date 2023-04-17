@@ -73,6 +73,8 @@ export default class App extends Component {
 
 Note that we have created a ref to the object, as the renderer has methods we can use to [send commands to the renderer](https://github.com/AI-NC/web-renderer/wiki/Renderer-Commands#commands-when-using-the-react-component).
 
+**NOTE:** Reacts strict mode will for some reason try to load the renderer twice, but without calling close. This will cause it to crash _while in development_ if strict mode is enabled on the component.
+
 Likewise we have provided an [update_function](https://github.com/AI-NC/web-renderer/wiki/Renderer-Events#events-when-using-the-react-component) so the renderer can send messages to your application.
 
 _A full example can be seen in [renderer-react/App.tsx](https://github.com/AI-NC/web-renderer/blob/main/renderer-react/src/App.tsx)_
