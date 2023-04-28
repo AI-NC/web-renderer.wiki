@@ -1,3 +1,7 @@
+# DEPRICATED: This package is no longer supported
+
+### See the [renderer-react-demo](https://github.com/AI-NC/renderer-react-demo) for the new method of using the AI-NC renderer.
+
 # Welcome to the AI-NC Web Renderer Wiki!
 
 The AI-NC Web Renderer is an online 3D model viewer that specialises in parametric CAD models. This renderer is written in Rust and compiled into WebAssembly (WASM), making it compatible with any website that uses JavaScript or TypeScript. With the AI-NC Web Renderer, you can easily view 3D models in your web browser without the need for additional plugins or software.
