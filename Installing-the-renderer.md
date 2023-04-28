@@ -1,3 +1,7 @@
+# DEPRICATED: This package is no longer supported
+
+### See the [renderer-react-demo](https://github.com/AI-NC/renderer-react-demo) for the new method of using the AI-NC renderer.
+
 There are two similar ways of adding the AI-NC package/s to your repository. The first is adding a line to your `.npmrc` file, and the second is adding them with `npm` or `yarn`. The following instructions are for `npm` but `yarn` has analogous methods.
 
 ## Getting an authorisation token
