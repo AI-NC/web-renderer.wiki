@@ -1,3 +1,7 @@
+# DEPRICATED: This package is no longer supported
+
+### See the [renderer-react-demo](https://github.com/AI-NC/renderer-react-demo) for the new method of using the AI-NC renderer.
+
 # Commands
 Commands are used to allow for control of the renderer from the surrounding application. They are called on the `GolfRenderer` object, for example:
 
