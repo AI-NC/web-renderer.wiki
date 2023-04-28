@@ -1,3 +1,7 @@
+# DEPRICATED: This package is no longer supported
+
+### See the [renderer-react-demo](https://github.com/AI-NC/renderer-react-demo) for the new method of using the AI-NC renderer.
+
 # AI-NC Web Renderer Core
 This wiki provides information on how to use the AI-NC Web Renderer Core package. This package contains the Wasm and JS/TS bindings for AI-NC's Web .golf renderer.
 
